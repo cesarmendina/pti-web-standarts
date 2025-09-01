@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Italianno&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@font-face {
+    font-family: 'Discord';
+    src: url('/public/assets/fonts/cb2bde.woff2');
+    font-weight: 100;
+
+}
+
+@font-face {
+    font-family: 'Discord';
+    src: url('/public/assets/fonts/ggsans-Semibold.woff2');
+    font-weight: 200;
+
+}
+
+@font-face {
+    font-family: 'Discord';
+    src: url('/public/assets/fonts/GintoNormalVariable.ttf');
+    font-weight: 300;
+
+}
+
+@font-face {
+    font-family: 'Discord';
+    src: url('/public/assets/fonts/ggsans-Normal.woff2');
+    font-weight: 400;
+
+}
+
+@font-face {
+    font-family: 'Discord';
+    src: url('/public/assets/fonts/GintoDiscord-Medium.woff2');
+    font-weight: 500;
+
+}
+
+@font-face {
+    font-family: 'Discord';
+    src: url('/public/assets/fonts/GintoDiscord-Regular.woff2');
+    font-weight: 600;
+
+}
+
+@font-face {
+    font-family: 'Discord';
+    src: url('/public/assets/fonts/GintoDiscordNord-Bold.woff2');
+    font-weight: 700;
+
+}
+
+@font-face {
+    font-family: 'Discord';
+    src: url('/public/assets/fonts/abcgintonord-800-extrabold.woff2');
+    font-weight: 800;
+
+}
+
+
+
+
+
+
